@@ -165,7 +165,7 @@ body{
 }
 
 .feature-item p{
-  margin:0 !important;
+  margin:0;
   color:#555;
 }
 
@@ -581,4 +581,5 @@ body{
     font-size: 20px;
   }
 }
+
 
