@@ -449,6 +449,7 @@ body{
 
   /* Close button */
   .close-btn {
+    display:block;
     color: #fff;
     padding: 16px;
     cursor: pointer;
@@ -580,3 +581,4 @@ body{
     font-size: 20px;
   }
 }
+
